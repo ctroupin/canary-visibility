@@ -11,7 +11,7 @@ tags: ["El Hierro", "La Palma"]
 
 The two islands are relatively close (less than 70 km), making the observation easy in the absence of clouds.
 
-![Distances between La Palma and El Hierro](mindist_lapalma_elhierro.png)
+{{< mapframe "maps/elhierro-lapalma.html" "1000%" "500px" >}}
  
 ## Panorama
 

@@ -9,7 +9,7 @@ summary: "Visibility: moderada"
 tags: ["Fuerteventura", "Gran Canaria"]
 ---
 
-![Distancias entre Fuerteventura y Gran Canaria](mindist_fuerteventura_grancanaria.png)
+{{< mapframe "maps/fuerteventura-grancanaria.html" "1000%" "500px" >}}
 
 ## Panorama
 

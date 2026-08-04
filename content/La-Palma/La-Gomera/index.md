@@ -9,7 +9,7 @@ summary: "Visibility: frequent"
 tags: ["La Gomera", "La Palma"]
 ---
 
-![Distances between La Palma and El Hierro](mindist_lapalma_lagomera.png)
+{{< mapframe "maps/lagomera-lapalma.html" "1000%" "500px" >}}
 
 ## Panorama
 
