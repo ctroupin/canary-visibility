@@ -9,8 +9,7 @@ summary: "Visibility: frequent"
 tags: ["El Hierro", "La Gomera"]
 ---
 
-- Shortest distance: 66.7 km
-- Distance between summits: 88.6 km
+{{< mapframe "maps/lagomera-elhierro.html" "1000%" "500px" >}}
 
 With the shortest distance between them below 70 km, observing El Hierro from La Gomera is not too difficult.
 

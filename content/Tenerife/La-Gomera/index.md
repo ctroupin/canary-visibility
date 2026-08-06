@@ -9,5 +9,4 @@ summary: " Visibility: frequent"
 tags: ["La Gomera", "Tenerife"]
 ---
 
-- Shortest distance: 29.5 km
-- Distance between summits: 62.1 km
+{{< mapframe "maps/tenerife-lagomera.html" "1000%" "500px" >}}

@@ -9,8 +9,7 @@ summary: "Visibility: intermediate"
 tags: ["Tenerife", "El Hierro"]
 ---
 
-- Shortest distance: 120.5 km
-- Distance between summits: 150.0 km
-  
+{{< mapframe "maps/tenerife-elhierro.html" "1000%" "500px" >}}
+
 
 {{< x user="FernandoMart32" id="1478323386715623427" >}}

@@ -9,7 +9,11 @@ summary: "Visibility: frequent"
 tags: ["La Gomera", "La Palma"]
 ---
 
+<<<<<<< HEAD
 {{< mapframe "maps/lagomera-lapalma.html" "1000%" "500px" >}}
+=======
+{{< mapframe "maps/lapalma-lagomera.html" "1000%" "500px" >}}
+>>>>>>> e7051d7 (adding leaflet maps)
 
 ## Panorama
 

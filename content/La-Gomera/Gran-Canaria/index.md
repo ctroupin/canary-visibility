@@ -9,8 +9,7 @@ summary: "Visibility: intermediate"
 tags: ["La Gomera", "Gran Canaria"]
 ---
 
-- Shortest distance: 141.2 km
-- Distance between summits: 165.4 km
+{{< mapframe "maps/lagomera-grancanaria.html" "1000%" "500px" >}}
 
 Gran Canaria is almost visible totally, except the northern part which is hidden by Tenerife.
 

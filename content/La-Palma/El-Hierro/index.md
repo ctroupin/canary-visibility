@@ -11,7 +11,7 @@ tags: ["El Hierro", "La Palma"]
 
 The two islands are relatively close (less than 70 km), making the observation easy in the absence of clouds.
 
-{{< mapframe "maps/elhierro-lapalma.html" "1000%" "500px" >}}
+{{< mapframe "maps/lapalma-elhierro.html" "1000%" "500px" >}}
  
 ## Panorama
 

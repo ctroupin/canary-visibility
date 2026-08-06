@@ -9,6 +9,8 @@ summary: "Visibility: rare "
 tags: ["Fuerteventura", "Tenerife"]
 ---
 
+{{< mapframe "maps/tenerife-fuerteventura.html" "1000%" "500px" >}}
+
 - Shortest distance: 254.8 km
 - Distance between summits: 224.9 km
   

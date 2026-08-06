@@ -9,9 +9,7 @@ summary: "Visibility: frequent"
 tags: ["La Gomera", "La Palma"]
 ---
 
-- Shortest distance: 62.6 km
-- Distance between summits: 95.0 km
-
+{{< mapframe "maps/lagomera-lapalma.html" "1000%" "500px" >}}
 
 | ![Panorama](lagomera_lapalma_pano.png) |
 | :--: |

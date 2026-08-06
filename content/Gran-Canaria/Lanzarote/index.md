@@ -9,8 +9,7 @@ summary: "Visibility: rare"
 tags: ["Gran Canaria", "Lanzarote"]
 ---
 
-- Shortest distance: 185.0 km
-- Distance between summits: 238.1 km
+ {{< mapframe "maps/grancanaria-lanzarote.html" "1000%" "500px" >}}
 
 | ![Lanzarote from Gran Canaria](grancanaria_lanzarote.jpg) |
 |:--:| 

@@ -9,4 +9,5 @@ summary: "Seeing Gran Canaria from El Hierro is possible, yet not frequent."
 tags: ["Tenerife", "El Hierro"]
 ---
 
+{{< mapframe "maps/tenerife-elhierro.html" "1000%" "500px" >}}
 

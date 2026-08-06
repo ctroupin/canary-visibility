@@ -9,6 +9,8 @@ summary: "Visibility: intermediate"
 tags: ["La Gomera", "Gran Canaria"]
 ---
 
+{{< mapframe "maps/grancanaria-lagomera.html" "1000%" "500px" >}}
+
 Vista desde el centro de Gran Canaria center, La Gomera aparece parcialmente tapada por el sur de Tenerife, a veces haciendo dificil ver que son dos islas distintas.
 
 | ![Panorama simulado desde el Pico de las Nieves](grancanaria_lagomera_pano.png) |

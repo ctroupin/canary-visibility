@@ -10,5 +10,6 @@ tags: ["Gran Canaria", "Lanzarote"]
 ---
 
 
- 
+ {{< mapframe "maps/grancanaria-lanzarote.html" "1000%" "500px" >}}
+
 

@@ -11,5 +11,4 @@ multiline"
 tags: ["La Gomera", "Tenerife"]
 ---
 
-okokokok
-okokokok
+{{< mapframe "maps/tenerife-lagomera.html" "1000%" "500px" >}}

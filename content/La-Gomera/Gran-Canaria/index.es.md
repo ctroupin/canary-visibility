@@ -9,6 +9,8 @@ summary: "Ver Gran Canaria desde El Hierro es possible pero no es frecuente."
 tags: ["El Hierro", "Gran Canaria"]
 ---
 
+{{< mapframe "maps/elhierro-grancanaria.html" "1000%" "500px" >}}
+
 
 
  
