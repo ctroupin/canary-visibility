@@ -9,7 +9,10 @@ summary: "Visibility: moderate"
 tags: ["Fuerteventura", "Gran Canaria"]
 ---
 
-Separated by 85 km (between Gando and Jandía), the islands are in good conditions to be seen from one to the other. The distance between the summits (120 km) is also sufficiently low to allow their observation.
+## Distances 
+
+Separated by 85 km (between Gando and Jandía), the islands are in good conditions to be seen from one to the other.      
+The distance between the summits (120 km) is also sufficiently low to allow their observation.
 
 {{< mapframe "maps/fuerteventura-grancanaria.html" "1000%" "500px" >}}
 
