@@ -5,7 +5,6 @@ theme: hugo-refresh
 # theme: ../..
 
 ignoreErrors: ["error-remote-getjson"]
-
 #########################################
 ######## Uncomment this option ##########
 #########################################
@@ -29,7 +28,7 @@ blackfriday:
 Taxonomies:
   tag: "tags"
 
-ignoreLogs: ['warning-goldmark-raw-html']
+ignoreLogs: ['shortcode-x-getremote','warning-goldmark-raw-html']
 
 markup:
      goldmark:
