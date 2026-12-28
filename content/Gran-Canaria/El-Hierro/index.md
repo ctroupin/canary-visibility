@@ -12,22 +12,19 @@ tags: ["El Hierro", "Gran Canaria"]
 El Hierro is located at about 240 km from Gran Canaria, with an altitude similar to La Gomera.    
 When La Gomera is visible, then there is a chance El Hierro also is: you need to look for it to the left of La Gomera and cross your fingers.
 
+## Distance map
 {{< mapframe "maps/grancanaria-elhierro.html" "1000%" "500px" >}}
 
-In order to tell the difference with clouds, it is useful to know the shape of the island, and also behing which montains of Gran Canaria it is located (around Inagua).
+
+## Panorama
+
+In order to tell the difference with clouds, it is useful to know the shape of the island, and also behinid which montains of Gran Canaria it is located (around Inagua when seen from Pico de las Nieves).
 
 | ![El Hierro panorama](grancanaria_elhierro_pano.png) | 
 |:--:| 
 | El Hierro from Gran Canaria, simulation from https://www.peakfinder.org |
 
-
-![El Hierro seen from the Ventana del Nublo](grancanaria_elhierro5.jpg)
-
-![El Hierro seen from Gran Canaria](grancanaria_elhierro3.jpg)
-
-![El Hierro seen from Gran Canaria](grancanaria_elhierro2.jpg)
-
-![El Hierro seen from Gran Canaria](grancanaria_elhierro4.jpg)
+{{< carousel items="1" height="500" unit="px" duration="1000000" data="images" >}}
 
 ## Photographers
 
@@ -36,8 +33,8 @@ Plenty of pictures are available on social media, most of them taken at sunset, 
 ### Juan Antonio Rico
 {{< x user="JuanAntRico" id="1654058097608884226" >}}
 
-### Mr Vivar
-{{< x user="mr_vivar_" id="1477939297147830275" >}}
+[//]: # (### Mr Vivar)
+[//]: # ({{< x user="mr_vivar_" id="1477939297147830275" >}})
 
 ### Adrián Díaz
 {{< x user="AdrianDiJi" id="1604870385862049793" >}}
