@@ -64,9 +64,10 @@
 <script>
 
 	const map = L.map('map').setView([28.1995593, -15.7106946], 8);
-	L.tileLayer.provider('CartoDB.Positron').addTo(map);
+	var mainlayer = L.tileLayer.provider('CartoDB.Positron', {variant: 'light_all', apikey: 'cb1_3sas_3_313656fbc3998b56a3eb2d47'});	
+	mainlayer.addTo(map);
 	var baseMaps = {
-		"CartoDB": L.tileLayer.provider('CartoDB.Positron'),
+		"CartoDB": mainlayer,
 		"CyclOSM": L.tileLayer.provider('CyclOSM'),
 		"OpenStreetMap": L.tileLayer.provider('OpenStreetMap.Mapnik'),
 		"ESRI World Imagery": L.tileLayer.provider('Esri.WorldImagery'),

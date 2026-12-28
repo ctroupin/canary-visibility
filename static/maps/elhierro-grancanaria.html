@@ -72,7 +72,7 @@
 
 
 	const map = L.map('map').setView(calculateMeanPosition(topIsland1, topIsland2), 9);
-	var mainlayer = L.tileLayer.provider('CartoDB.Positron', {variant: 'light_all', apikey: 'cb1_3sas_3_313656fbc3998b56a3eb2d47'})
+	var mainlayer = L.tileLayer.provider('CartoDB.Positron', {variant: 'light_all', apikey: 'cb1_3sas_3_313656fbc3998b56a3eb2d47'});
 	mainlayer.addTo(map);
 	var baseMaps = {
 		"CartoDB": mainlayer,
